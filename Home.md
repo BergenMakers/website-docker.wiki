@@ -1,6 +1,37 @@
 # Welcome to the website-docker wiki!
 
 ## Feature list
+* About us
+    * Our purpose?
+    * To provide an inspiring welcoming, well equipped space for start-ups and makers of all ages and abilities… ?
+    * Contact details
+        * Phone
+        * Opening hours?
+	    * Bank account
+	* PR stuff?
+	    * Pics, text
+	* Samarbeidspartnere
+* What can I do?
+    * Lists of equipment
+    * Projects
+    * Classes\Courses
+    * Qualifications
+* Payment
+* Booking of courses
+* Booking of equipment
+* Contracts
+
+* Calendar
+    * Meetings
+    * Events
+    * Contests
+* Gallery!
+    * Pics and videos
+    * Members projects
+    * Events
+* Blog
+    * Great leader says: What
+
 
 ## Guidlines
 
